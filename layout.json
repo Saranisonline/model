@@ -1,0 +1,64 @@
+{
+  "type": "container",
+  "children": [
+    {
+      "type": "navbar",
+      "children": [
+        {
+          "type": "text",
+          "text": "Logo"
+        },
+        {
+          "type": "text",
+          "text": "Home"
+        },
+        {
+          "type": "text",
+          "text": "About"
+        },
+        {
+          "type": "text",
+          "text": "Contact"
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "children": [
+        {
+          "type": "text",
+          "text": "HERO SECTION"
+        },
+        {
+          "type": "button",
+          "text": "CTA Button"
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "children": [
+        {
+          "type": "card",
+          "text": "Feature 1"
+        },
+        {
+          "type": "card",
+          "text": "Feature 2"
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "children": [
+        {
+          "type": "text",
+          "text": "Testimonials"
+        }
+      ]
+    },
+    {
+      "type": "footer"
+    }
+  ]
+}
